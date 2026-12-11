@@ -1,7 +1,7 @@
 
 ---
 title: PakPolicy AI
-emoji: 🇵🇰
+emoji: "🤖"
 colorFrom: blue
 colorTo: green
 sdk: gradio
